@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+.yarn/*
+.yarnrc.yml
+
+# TypeScript build
+dist/
+
+# Env & local config
+.env
+.env.*.local
+
+# SQLite (keep folder, ignore db)
+server/data/*.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
